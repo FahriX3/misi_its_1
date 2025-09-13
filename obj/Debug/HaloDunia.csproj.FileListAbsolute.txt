@@ -1,0 +1,10 @@
+F:\projek kelas industr\HaloDunia\HaloDunia\bin\Debug\HaloDunia.exe.config
+F:\projek kelas industr\HaloDunia\HaloDunia\bin\Debug\HaloDunia.exe
+F:\projek kelas industr\HaloDunia\HaloDunia\bin\Debug\HaloDunia.pdb
+F:\projek kelas industr\HaloDunia\HaloDunia\obj\Debug\HaloDunia.csproj.AssemblyReference.cache
+F:\projek kelas industr\HaloDunia\HaloDunia\obj\Debug\HaloDunia.Form1.resources
+F:\projek kelas industr\HaloDunia\HaloDunia\obj\Debug\HaloDunia.Properties.Resources.resources
+F:\projek kelas industr\HaloDunia\HaloDunia\obj\Debug\HaloDunia.csproj.GenerateResource.cache
+F:\projek kelas industr\HaloDunia\HaloDunia\obj\Debug\HaloDunia.csproj.CoreCompileInputs.cache
+F:\projek kelas industr\HaloDunia\HaloDunia\obj\Debug\HaloDunia.exe
+F:\projek kelas industr\HaloDunia\HaloDunia\obj\Debug\HaloDunia.pdb
